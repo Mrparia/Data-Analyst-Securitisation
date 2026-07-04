@@ -718,4 +718,3 @@ CALCULATE(
 
 ---
 
-*This library is designed to paste directly into Power BI Desktop (Modeling → New Measure), Tabular Editor for calculation groups, or SSAS Tabular via SSDT. All measures reference table/column names exactly as they appear in your four uploaded CSVs.*
